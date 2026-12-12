@@ -15,5 +15,6 @@
   "tex": "paper/main.tex",
   "abstract": "A hereditary factorial class of bipartite incidence graphs does not admit sparse signed tree models. Every four-cycle-free graph with n vertices and m edges needs at least m−n signed transversal pairs. This answers ICALP 2026 article 40, Question 6.",
   "verification": "11 Lean 4.33.1 modules and 57 standard-only reports verify the signed-pair obstruction, labeled count and finite-field examples. Four exact scripts and an independent cold replay passed; the tree-to-support translation appears in the paper.",
-  "aiDisclosure": "AI tools assisted research, writing, and formal verification. This is a preprint, not a peer-reviewed publication."
+  "aiDisclosure": "AI tools assisted research, writing, and formal verification. This is a preprint, not a peer-reviewed publication.",
+  "doi": "10.5281/zenodo.25136678"
 }

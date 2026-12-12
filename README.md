@@ -1,5 +1,7 @@
 # A Hereditary Factorial Class Without Sparse Signed Tree Models
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25136678.svg)](https://doi.org/10.5281/zenodo.25136678)
+
 **Yuanhongde Wang** · [ORCID](https://orcid.org/0009-0002-0915-1481) · [Paper](paper/main.pdf) · [Source](paper/main.tex)
 
 This preprint answers **Question 6** in Bonnet, Geniet, Kim and Moon, [ICALP 2026, article 40](https://doi.org/10.4230/LIPIcs.ICALP.2026.40), p. 40:7. A hereditary graph class can have at most factorial labelled speed yet fail to admit signed tree models with a linear number of transversal pairs.
