@@ -1,0 +1,32 @@
+{
+  "status": "SOLVED",
+  "headline": "No: a hereditary factorial incidence class requires at least q³ − 2q² signed tree pairs at 2q² vertices for each q = 2^d, d ≥ 1.",
+  "source": "10.4230/LIPIcs.ICALP.2026.40, Question 6, p. 40:7",
+  "theorems": [
+    "Inci.simultaneous",
+    "Inci.signed_panels",
+    "Inci.pair_bound",
+    "Inci.products_independent",
+    "Inci.hereditary",
+    "Inci.speed",
+    "Inci.dense",
+    "Inci.witnesses",
+    "Inci.defeat",
+    "Inci.negative_answer"
+  ],
+  "lean_files": [
+    "lean/Variation.lean",
+    "lean/Rectangles.lean",
+    "lean/Leaves.lean",
+    "lean/Orders.lean",
+    "lean/Hierarchy.lean",
+    "lean/Pairs.lean",
+    "lean/Patterns.lean",
+    "lean/Class.lean",
+    "lean/Plane.lean",
+    "lean/Conclusion.lean",
+    "lean/Incidences.lean"
+  ],
+  "verify_cmd": "bash verification/replay.sh",
+  "scope": "General laminar supports with ordinary unordered pair count and no-cross. The translation from a full binary tree to its node supports, and the auxiliary constructive upper estimate, are explained in the paper."
+}

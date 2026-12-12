@@ -1,0 +1,50 @@
+[
+  {
+    "c4_free_models": 1,
+    "distinct_graphs": 1,
+    "largest_optimum": 0,
+    "maximum_candidate_pairs": 0,
+    "mixed_sign_models": 0,
+    "n": 1,
+    "pair_occurrences": 0,
+    "shapes": 1,
+    "signed_models": 1,
+    "unsigned_families": 1
+  },
+  {
+    "c4_free_models": 3,
+    "distinct_graphs": 2,
+    "largest_optimum": 1,
+    "maximum_candidate_pairs": 1,
+    "mixed_sign_models": 0,
+    "n": 2,
+    "pair_occurrences": 2,
+    "shapes": 1,
+    "signed_models": 3,
+    "unsigned_families": 2
+  },
+  {
+    "c4_free_models": 162,
+    "distinct_graphs": 8,
+    "largest_optimum": 2,
+    "maximum_candidate_pairs": 4,
+    "mixed_sign_models": 100,
+    "n": 3,
+    "pair_occurrences": 432,
+    "shapes": 2,
+    "signed_models": 162,
+    "unsigned_families": 32
+  },
+  {
+    "c4_free_models": 103671,
+    "distinct_graphs": 64,
+    "largest_optimum": 4,
+    "maximum_candidate_pairs": 11,
+    "mixed_sign_models": 110028,
+    "n": 4,
+    "pair_occurrences": 698382,
+    "shapes": 5,
+    "signed_models": 115911,
+    "unsigned_families": 2944
+  }
+]

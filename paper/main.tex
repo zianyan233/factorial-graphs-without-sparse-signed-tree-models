@@ -1,0 +1,249 @@
+\documentclass[10pt]{article}
+\usepackage{amsmath,amssymb}
+\usepackage{unicode-math}
+\usepackage{lmodern}
+\usepackage[a4paper,top=24mm,bottom=24mm,left=27mm,right=27mm,headheight=14pt,headsep=7mm]{geometry}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{153A54}
+\definecolor{accent}{HTML}{14645D}
+\usepackage[unicode,colorlinks=true,urlcolor=accent,linkcolor=ink,citecolor=ink]{hyperref}
+\hypersetup{pdftitle={A Hereditary Factorial Class Without Sparse Signed Tree Models},pdfauthor={Yuanhongde Wang}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt plus 1pt minus 0.5pt}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\sct}[2]{\par\vspace{3pt}{\color{ink}\Large\bfseries #1\quad #2}\par\vspace{2pt}}
+\newcommand{\lead}[1]{\textbf{\color{ink}#1}\enspace}
+\newcommand{\qend}{\hfill\(\square\)}
+\newcommand{\cl}{\mathcal C}
+\newcommand{\vol}{\mathcal V}
+\newcommand{\st}{\sigma}
+\newcommand{\F}{\mathbb F}
+\newcommand{\supp}{\operatorname{supp}}
+\makeatletter
+\def\ps@research{\def\@oddhead{\hbox to\textwidth{\small\color{ink}%
+Yuanhongde Wang\hfil Sparse signed tree models}}%
+\let\@evenhead\@oddhead\def\@oddfoot{\hbox to\textwidth{\small\color{ink}%
+Incidence graphs\hfil\thepage}}\let\@evenfoot\@oddfoot}
+\makeatother
+\pagestyle{research}
+\raggedbottom
+\begin{document}
+\fontsize{11.6pt}{15.7pt}\selectfont
+\thispagestyle{plain}
+{\small\color{accent}\bfseries PREPRINT \enspace / \enspace VERSION 1.0.0 \hfill 13 December 2026}
+\par\vspace{5pt}
+{\huge\color{ink}\bfseries A Hereditary Factorial Class Without\\[3pt]Sparse Signed Tree Models}\par
+\vspace{4pt}
+{\large Yuanhongde Wang}\quad
+\href{https://orcid.org/0009-0002-0915-1481}{\small 0009-0002-0915-1481}
+
+
+\vspace{4pt}
+\lead{Abstract.} A graph class can have few labelled graphs even though some of its
+members require almost one signed tree pair per edge. We prove that every signed
+tree model of a four-cycle-free graph with $n$ vertices and $m$ edges has at least
+$m-n$ transversal pairs. The proof compares the mixed variation of the adjacency
+matrix with the variation created by a single rectangular overwrite. Finite incidence
+graphs over one fixed field form a hereditary factorial class containing graphs with
+$n=2q^2$ and $m=q^3$ for every power of two $q\ge2$. This answers Question~6 of
+Bonnet, Geniet, Kim and Moon in the negative.
+
+\sct{1}{The counting converse fails}
+Write $\st(G)$ for the least number of transversal pairs in a signed tree model of a
+finite simple graph $G$. The tree itself is not charged. An $n$-leaf tree with a
+positive pair for each individual edge gives $\st(G)\le |E(G)|$.
+
+A class has \emph{sparse signed tree models} if $\st(G)=O(n)$ uniformly on its
+$n$-vertex members. Such a class is \emph{factorial}: the number of its graphs on
+a fixed set of $n$ labels is at most $2^{O(n\log n)}$. In Question~6 of
+\cite[p.~40:7]{bgkm}, Bonnet, Geniet, Kim and Moon ask whether this condition
+suffices when the class is hereditary, that is, closed under induced subgraphs.
+
+\lead{Theorem 1.} There is a hereditary factorial class $\cl$ of bipartite graphs
+without four-cycles such that, for every $q=2^d$ with $d\ge1$, some $G_q\in\cl$
+on $2q^2$ vertices satisfies
+\[
+               q^3-2q^2 \ \le\ \st(G_q)\ \le\ q^3 .
+\]
+In particular, $\st(G_q)/|V(G_q)|\ge q/2-1$ is unbounded. As a concrete scale,
+$G_{32}$ has $2{,}048$ vertices and $32{,}768$ edges. Every signed model needs
+at least $30{,}720$ pairs; the construction in \S4 uses $30{,}816$.
+Thus even with negative pairs the saving over the singleton model is at most $1/16$.
+
+\lead{Relation to interval bicliques.}
+The conversion in \cite[Theorem~1]{bgkm} already gives an avenue to a weaker
+bound. A signed model of size $p$ yields an edge partition into $O(p)$ bicliques
+whose shores are intervals of a common order. In a graph without four-cycles
+each nonempty biclique is a star. A star of $r$ edges uses $r-1$ consecutive
+pairs on its leaf side. No such pair can be used twice: different centers would
+give a four-cycle, and the same center would repeat edges. Thus $k$ stars cover
+at most $k+n-1$ edges when $n\ge1$.
+
+This yields $m\le O(p)+n-1$. We instead account directly for signed pairs, with
+coefficient one and no dependence on the conversion constant. The incidence
+family below also shows how close the saving $m-\st(G)$ can come to $n$.
+
+\newpage
+\sct{2}{What one signed pair can save}
+\lead{Theorem 2.} If $G$ has $n$ vertices, $m$ edges and no four-cycle as a
+subgraph, then $\st(G)\ge m-n$.
+
+\lead{From the tree to nested rectangles.}
+In the convention of \cite[\S2.2]{bgkm}, vertices are the leaves of a rooted full
+binary tree. An unordered pair of incomparable nodes carries at most one sign,
+positive or negative. Crossings are forbidden: one pair cannot have an endpoint
+strictly above one endpoint of the other pair while the reverse holds for the
+remaining endpoints.
+
+For leaves $i,j$, consider the signed pairs that can be oriented with one endpoint
+above or equal to $i$ and the other above or equal to $j$. A pair covers $i,j$
+if no other such signed pair has both endpoints weakly below its corresponding
+endpoints, with at least one strictly below. The leaves are adjacent exactly when a positive pair
+covers them. No cover means no edge.
+
+The support of a node is its descendant leaf set. These sets are laminar, and
+proper descent strictly reduces support: at any branching the unused child has
+a leaf. Distinct nodes therefore have distinct supports. For a pair with supports
+$X,Y$, take both $X\times Y$ and $Y\times X$, with the given sign. If two such
+oriented rectangles intersect, their row supports are comparable, and so are
+their column supports. Strict comparisons in opposite directions would cross.
+Consequently the rectangles are nested whenever they intersect. Ordering by
+increasing sum of shore sizes puts the innermost cover first.
+
+\lead{Variation budget.}
+The claim is immediate for $n\le1$. Otherwise take the cyclic successor $s$ of
+a depth-first leaf order, so all supports are intervals before wrapping. Define
+\[
+ \vol(A)=\sum_{i,j}\left|A_{ij}-A_{s(i)j}-A_{i\,s(j)}+A_{s(i)s(j)}\right|.
+\]
+For an indicator $R_{ij}=1_X(i)1_Y(j)$ of an oriented rectangle, the difference
+inside factors. Hence $\vol(R)\le 2\cdot 2=4$, counting the transitions of each
+shore. Paint the all-zero matrix in reverse order, outer rectangles first,
+writing $1$ for positive and $0$ for negative. The old value on a new rectangle
+is constant: every previously painted rectangle either contains it or misses it.
+Each step thus adds $0$, $R$ or $-R$. By subadditivity, the final adjacency
+matrix satisfies $\vol(A)\le 8p$ for $p$ signed pairs.
+
+\lead{The reverse inequality.}
+For a binary window $\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)$,
+put $u=a+d$ and $v=b+c$. Since $\min(u,v)\le uv$ for nonnegative integers,
+\[
+ a+b+c+d\le |a-b-c+d|+2(ab+ac+bd+cd).
+\]
+Sum over adjacent cyclic row and column pairs. Each product has sum at most
+$n$: any two consecutive rows are distinct and have at most one common $1$,
+and likewise for columns. Otherwise four distinct vertices, distinct also across
+the two shores because the diagonal is zero, form a four-cycle. The left side
+counts each ordered adjacency entry four times. Thus
+$8m\le\vol(A)+8n\le8p+8n$, proving Theorem~2.\qend
+
+\newpage
+\sct{3}{One fixed field, arbitrarily dense examples}
+
+Let $K=\overline{\F_2}$. A graph belongs to $\cl$ if its vertices can be divided
+into points and lines, each with a pair of coordinates in $K$. Distinct vertices
+on the same shore must have different ordered pairs of coordinates. A line $(a,b)$ and a point
+$(x,y)$ are adjacent precisely when
+\[
+                               y=ax+b.
+\]
+There are no edges within either shore. The division and coordinates are witnesses,
+not part of the graph. Restricting witnesses to a vertex subset proves heredity.
+Two lines sharing two points satisfy $(a-a')(x-x')=0$ by subtraction. In the first
+case their intercepts agree as well, and in the second case the two points agree.
+Thus every member has no four-cycle.
+
+\lead{Counting labelled members.}
+We give the short product argument for zero-patterns of polynomials
+\cite{rbg}, using a coarse bound on individual degrees. For a fixed labelling
+by $1,\ldots,n$, first record the role of each vertex, in at most $2^n$ ways.
+Use variables $X_i,Y_i$ for its two coordinates and introduce $n^2$ tests
+\[
+                    P_{ij}=X_i X_j+Y_i-Y_j .
+\]
+For an assignment $z$ of all coordinates write $S(z)$ for the set of indices
+$(i,j)$ with $P_{ij}(z)\ne0$. To test adjacency read the ordered index with
+line first and point second: it must be absent from $S(z)$. This reconstructs all
+edges from the roles and $S(z)$.
+
+For every realized set $S$ form $Q_S=\prod_{(i,j)\in S}P_{ij}$. These polynomials
+are linearly independent over $K$. Indeed, given any nonzero relation, choose a
+smallest-cardinality index set $S$ with nonzero coefficient and evaluate at a
+realization of $S$. The term $Q_T$ survives exactly when $T\subseteq S$, so the
+only nonzero contribution comes from $S$ itself, a contradiction.
+
+Each individual degree of $Q_S$ is at most $2n^2$. Counting monomials in this
+box bounds the dimension by $(2n^2+1)^{2n}$. The number of labelled graphs
+in $\cl$ is therefore at most
+\[
+                   2^n(2n^2+1)^{2n}=2^{O(n\log n)}.
+\]
+Using one fixed field for all graph orders matters: the same vector space bounds
+all patterns at a given order.
+
+\lead{Proof of Theorem 1.}
+For $q=2^d$, $d\ge1$, embed $\F_q$ in $K$. Take all $q^2$ points and all $q^2$
+nonvertical lines with coordinates in this copy. Each line has exactly one point
+for each of the $q$ possible first coordinates, so $G_q$ has $q^3$ edges.
+Theorem~2 gives the lower bound and singleton pairs give the upper bound. In
+particular for any proposed coefficient $C$ and cutoff $N$, choose $q>2C+2$
+with $2q^2\ge N$. This contradicts any eventual bound $\st(G)\le Cn$.\qend
+
+\newpage
+\sct{4}{Sharpness and verification}
+\lead{Saving nearly $n$ pairs.}
+For each $b\in\F_q$ use the following two positive pairs:
+\begin{itemize}
+\item the horizontal line $(0,b)$ against the block of $q$ points $(x,b)$;
+\item the point $(0,b)$ against the block of $q-1$ lines $(a,b)$ with $a\ne0$.
+\end{itemize}
+Here the point and the line with identical coordinates are different vertices.
+All blocks of size greater than one are pairwise disjoint, so each can be made a
+subtree by building its own binary tree and joining the resulting roots and
+leftover leaves. The point singled out in the second pair belongs to the first
+block, but the horizontal line is outside the second block. There is no crossing.
+Every uncovered edge receives its own positive singleton pair, which cannot be
+strictly above any other pair at an endpoint.
+
+These edge-disjoint stars save $q(q-1)+q(q-2)$ pairs compared with singletons.
+Consequently
+\[
+               q^3-2q^2 \le \st(G_q) \le q^3-2q^2+3q .
+\]
+In particular the linear term in Theorem~2 cannot be replaced by $cn$ with a
+fixed $c<1$. If one changes the model to allow loops, \cite[Lemma~15]{bgkm}
+removes them at an extra cost of at most $n$ pairs. The resulting bound for that
+variant is $m-2n$, still sufficient to refute sparsity.
+
+\lead{Formal scope.}
+The accompanying Lean development starts from the unordered support pairs
+of \S2. The translation of a full binary tree into distinct laminar supports is
+the elementary argument given there. The formalization does not assume a
+leaf order: splitting the current order stably by increasing support size makes
+each support an interval, preserving earlier intervals contained in it or disjoint
+from it. It proves the two orientations, sorting and innermost-cover semantics,
+the variation bound, heredity, the labelled count over a field and the witnesses
+over finite subfields. The endpoint \texttt{Inci.negative\_answer} excludes every
+eventual linear bound. The auxiliary upper bound above and the comparison to
+previous conversions are ordinary arguments, not formal claims.
+
+\lead{Exact checks.}
+The scripts enumerate all $65{,}536$ binary $4\times4$ matrices and all
+$116{,}077$ legal signed assignments across ordered full binary tree shapes
+on one through four leaves. They also check product evaluation over $\F_2$ and
+the affine examples through $q=32$. The finite checks supplement, rather than
+replace, the uniform proofs.
+
+\begingroup\small
+\begin{thebibliography}{2}
+\bibitem{bgkm} É. Bonnet, C. Geniet, E. J. Kim and S. Moon.
+Fast shortest path in graphs with sparse signed tree models and applications.
+\emph{ICALP 2026}, article 40.
+\href{https://doi.org/10.4230/LIPIcs.ICALP.2026.40}{doi:10.4230/LIPIcs.ICALP.2026.40}.
+\bibitem{rbg} L. Rónyai, L. Babai and M. K. Ganapathy.
+On the number of zero-patterns of a sequence of polynomials.
+\emph{J. Amer. Math. Soc.} 14 (2001), 717--735.
+\href{https://doi.org/10.1090/S0894-0347-01-00367-8}{doi:10.1090/S0894-0347-01-00367-8}.
+\end{thebibliography}
+\endgroup
+\end{document}

@@ -1,0 +1,14 @@
+{
+  "title": "A Hereditary Factorial Class Without Sparse Signed Tree Models",
+  "creators": [
+    {
+      "name": "Wang, Yuanhongde",
+      "orcid": "0009-0002-0915-1481"
+    }
+  ],
+  "description": "<p>A hereditary factorial class of bipartite incidence graphs does not admit sparse signed tree models. Every four-cycle-free graph with n vertices and m edges needs at least m−n signed transversal pairs. This answers ICALP 2026 article 40, Question 6.</p><p>11 Lean 4.33.1 modules and 57 standard-only reports verify the signed-pair obstruction, labeled count and finite-field examples. Four exact scripts and an independent cold replay passed; the tree-to-support translation appears in the paper.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "license": "MIT",
+  "version": "1.0.0"
+}

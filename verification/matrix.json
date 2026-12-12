@@ -1,0 +1,10 @@
+{
+  "binary_matrices": 65536,
+  "derangements": 9,
+  "global_checks": 166689,
+  "global_equalities": 0,
+  "largest_mass": 9,
+  "local_equalities": 11,
+  "local_windows": 16,
+  "no_box_matrices": 18521
+}

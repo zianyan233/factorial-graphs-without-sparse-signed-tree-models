@@ -1,0 +1,13 @@
+name = "signed_incidences"
+version = "1.0.0"
+defaultTargets = ["Incidences"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.33.1"
+
+[[lean_lib]]
+name = "Incidences"
+roots = ["Variation","Rectangles","Leaves","Orders","Hierarchy","Pairs","Patterns","Class","Plane","Conclusion","Incidences"]
+leanOptions = {warningAsError = true}

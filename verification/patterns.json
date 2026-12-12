@@ -1,0 +1,42 @@
+[
+  {
+    "labelled_graphs": 1,
+    "n": 0,
+    "realized_patterns": 1,
+    "role_codes": 1,
+    "triangular_cells": 1,
+    "tuples": 1
+  },
+  {
+    "labelled_graphs": 1,
+    "n": 1,
+    "realized_patterns": 2,
+    "role_codes": 4,
+    "triangular_cells": 4,
+    "tuples": 4
+  },
+  {
+    "labelled_graphs": 2,
+    "n": 2,
+    "realized_patterns": 8,
+    "role_codes": 28,
+    "triangular_cells": 64,
+    "tuples": 16
+  },
+  {
+    "labelled_graphs": 7,
+    "n": 3,
+    "realized_patterns": 32,
+    "role_codes": 168,
+    "triangular_cells": 1024,
+    "tuples": 64
+  },
+  {
+    "labelled_graphs": 34,
+    "n": 4,
+    "realized_patterns": 128,
+    "role_codes": 840,
+    "triangular_cells": 16384,
+    "tuples": 256
+  }
+]

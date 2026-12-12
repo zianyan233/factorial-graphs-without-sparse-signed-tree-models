@@ -1,0 +1,82 @@
+[
+  {
+    "d": 1,
+    "edges": 8,
+    "explicit_positive_pairs": 6,
+    "irreducible_binary": "0b10",
+    "pair_lower_bound": 0,
+    "q": 2,
+    "variation": [
+      48,
+      64,
+      40,
+      64,
+      48
+    ],
+    "vertices": 8
+  },
+  {
+    "d": 2,
+    "edges": 64,
+    "explicit_positive_pairs": 44,
+    "irreducible_binary": "0b111",
+    "pair_lower_bound": 32,
+    "q": 4,
+    "variation": [
+      464,
+      512,
+      336,
+      512,
+      384
+    ],
+    "vertices": 32
+  },
+  {
+    "d": 3,
+    "edges": 512,
+    "explicit_positive_pairs": 408,
+    "irreducible_binary": "0b1011",
+    "pair_lower_bound": 384,
+    "q": 8,
+    "variation": [
+      3984,
+      4096,
+      3232,
+      4096,
+      3560
+    ],
+    "vertices": 128
+  },
+  {
+    "d": 4,
+    "edges": 4096,
+    "explicit_positive_pairs": 3632,
+    "irreducible_binary": "0b10011",
+    "pair_lower_bound": 3584,
+    "q": 16,
+    "variation": [
+      32528,
+      32768,
+      28992,
+      32768,
+      31592
+    ],
+    "vertices": 512
+  },
+  {
+    "d": 5,
+    "edges": 32768,
+    "explicit_positive_pairs": 30816,
+    "irreducible_binary": "0b100101",
+    "pair_lower_bound": 30720,
+    "q": 32,
+    "variation": [
+      261648,
+      262144,
+      246400,
+      262144,
+      259664
+    ],
+    "vertices": 2048
+  }
+]
